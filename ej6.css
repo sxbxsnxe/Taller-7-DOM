@@ -1,0 +1,72 @@
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  margin: 20px;
+  background: linear-gradient(135deg, #eef2f3, #ffffff);
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+#taskInput {
+  padding: 6px;
+  width: 260px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+}
+
+#addTask {
+  padding: 7px 14px;
+  margin-left: 6px;
+  cursor: pointer;
+  background-color: #3498db;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#addTask:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  margin-top: 12px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  justify-content: space-between;
+  width: 360px;
+  background: #fafafa;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.icons {
+  display: flex;
+  gap: 12px;
+}
+
+.check {
+  cursor: pointer;
+  color: #27ae60;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.check:hover {
+  color: #2ecc71;
+}
+
+.delete {
+  cursor: pointer;
+  color: #e74c3c;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+
+.delete:hover {
+  transform: rotate(15deg) scale(1.1);
+}
